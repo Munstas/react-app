@@ -1,0 +1,165 @@
+/* Overlay do modal de login */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(24, 26, 27, 0.78); /* fundo escuro e semi-transparente */
+  backdrop-filter: blur(2.5px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Caixa do modal de login */
+.modal-content {
+  background: #23272A; /* igual ao .homepage-container */
+  border-radius: 16px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+  padding: 40px 32px 32px 32px;
+  min-width: 340px;
+  max-width: 95vw;
+  color: #EDEDED;
+  position: relative;
+  animation: modalIn 0.2s;
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: translateY(-24px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.login-modal-inner {
+  position: relative;
+  width: 100%;
+}
+
+/* Botão de fechar (X) */
+.close-modal-btn {
+  position: absolute;
+  top: 20px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  color: #EDEDED;
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 2;
+  padding: 0;
+  line-height: 1;
+}
+.close-modal-btn:hover {
+  color: #4F8EF7;
+}
+
+/* Container do formulário de login */
+.loginpage-section {
+  min-height: unset;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  padding: 0;
+}
+.loginpage-container {
+  background: transparent; /* já está dentro do modal-content */
+  color: #EDEDED;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+/* Header/logo */
+.loginpage-header .logo {
+  display: block;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 32px;
+  font-size: 2.2rem;
+  color: #4F8EF7;
+}
+
+/* Formulário */
+.loginpage-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.loginpage-title {
+  font-size: 2rem;
+  color: #4F8EF7;
+  margin-bottom: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Inputs */
+.loginpage-input {
+  font-size: 1.15em;
+  color: #EDEDED;
+  padding: 14px 18px;
+  border: 1.5px solid #4F8EF7;
+  border-radius: 8px;
+  background: #181A1B;
+  margin-bottom: 10px;
+}
+
+/* Botões */
+.loginpage-btn, .register-btn {
+  background: #4F8EF7;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 14px 0;
+  font-size: 1.18em;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(79, 142, 247, 0.08);
+  transition: background 0.2s;
+}
+.loginpage-btn:hover, .register-btn:hover {
+  background: #2563eb;
+}
+
+/* Botão alternativo para registar/voltar ao login */
+.register-btn {
+  background: #23272A;
+  color: #4F8EF7;
+  border: 1.5px solid #4F8EF7;
+  margin-top: 0;
+}
+.register-btn:hover {
+  background: #4F8EF7;
+  color: #fff;
+}
+
+/* Mensagens de erro e sucesso */
+.loginpage-error {
+  color: #d32f2f;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 1.05rem;
+}
+.success-message {
+  color: #388e3c;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+  .modal-content {
+    min-width: 0;
+    max-width: 98vw;
+    padding: 24px 2vw 18px 2vw;
+  }
+}

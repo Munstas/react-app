@@ -1,0 +1,170 @@
+{
+  "posts": [
+    {
+      "id": "29cb",
+      "title": "Filhos são um luxo hoje em dia?",
+      "content": "Olá malta! Calhou em discussão com pessoas mais velhas, falar de pessoal que anda para aí a ter filhos (planeados!) sem ter condições para os ter e depois andar a sobrecarregar os avós ou então a passar dificuldades. Durante a conversa, houve quem usasse o argumento “tudo se cria” o que pode ser ok mas criam-se com dificuldades ou até mesmo traumas porque muitas vezes a falta de dinheiro trás problemas interpessoais, falta de atenção aos filhos, etc. E também vejo quem diga “então os filhos são só para os ricos?”. Não, não são mas quem está numa situação crítica sem filhos, tem de ser racional e pensar como podem preparar a vida para a vinda de um filho. Os filhos são pedem para nascer.\n\nQual é a vossa perspetiva? Planear ter filhos e depois logo se vê/ viver dependente de avós ou preparar a vida para os filhos?",
+      "username": "João"
+    },
+    {
+      "id": "e2a5",
+      "title": "Estou a mais de 10 anos a perseguir o sonho de ser comediante no estrangeiro. Acabei de lançar o meu primeiro solo — aqui está a história.",
+      "content": "Sou português e, nos últimos 10 anos, tenho feito de tudo para tentar viver do stand-up no estrangeiro.\n\nSaí de casa com 18 anos e fui tentar a sorte na América. Não tinha visto, tinha pouco dinheiro, e ainda menos noção do que estava a fazer. Acabei a dormir num carro e eventualmente tive de voltar a Portugal com a sensação de que tinha falhado.\n\nMas o sonho estava lá. Mudei-me para Londres — mais uma vez sem dinheiro — e comecei do zero. Fiz open mics em bares vazios durante anos. Havia noites em que o único público era o barman. Eventualmente fiquei sem dinheiro outra vez e voltei a Portugal. Achei que talvez fosse altura de desistir.\n\nMas voltei. E continuei. E agora, depois de tudo isso, lancei o meu primeiro solo de stand-up.\n\nChama-se What If. É sobre seguir um sonho improvável, sobre recomeçar vezes sem conta, e sobre o que é viver entre países e nunca sentir que se pertence verdadeiramente a nenhum.\n\nFaço stand-up em inglês. Não porque quero ser “internacional”, mas porque — por mais estranho que pareça — é a língua onde me sinto mais eu.\n\nO solo foi totalmente produzido e financiado por mim, e foi filmado em Londres. Está disponível no YouTube, de borla.\n\nSe alguma vez tentaste fazer algo que parecia estúpido ou impossível, talvez isto te diga alguma coisa.",
+      "username": "maria"
+    },
+    {
+      "id": "7e22",
+      "title": "Atingiram-se abaixo de mínimos na comunicação social portuguesa",
+      "content": "Na Sic Notícias está uma psicóloga a falar sobre luto numa situação como a do Diogo Jota, o que acho pertinente e interessante. A psicóloga:\n\nnunca apareceu na imagem enquanto falava porque a sic notícias prefere mostrar constantemente a entrada da igreja\n\nfoi interrompida constantemente e com perguntas muito parvas da jornalista (\"até quando se deve deixar a família chorar a morte?\" AN?!)\n\na cereja no topo do bolo, a psicóloga foi interrompida primeiro para dizer que estava a chegar o João Moutinho e depois para dizer que estavam a bater palmas ao João Moutinho. Palmas. Uma psicóloga a falar de luto numa altura em que parte de um país está em luto foi interrompida por uma jornalista para dizer que pessoas estavam a bater palmas a um jogador.\n\nO que é isto? O que é que se passa neste país? Estes profissionais não querem mesmo fazer melhor?\n\nEnfim. DEP Jota.",
+      "username": "samuel123"
+    }
+  ],
+  "comments": [
+    {
+      "id": "f9f7",
+      "postId": "29cb",
+      "text": "Eu acho que sim, cada vez mais os filhos são só para os ricos, se for para se fazer as coisas bem...",
+      "username": "João"
+    },
+    {
+      "id": "8f7a",
+      "postId": "29cb",
+      "text": "Se os jovens nem casa conseguem comprar… como é que se podem dar ao “luxo” de sustentar uma criança?",
+      "username": "maria"
+    },
+    {
+      "id": "61af",
+      "postId": "e2a5",
+      "text": "vi-te, salvo erro, a abrir para o Jim Jefferies no campo pequeno, não fazia ideia quem eras mas fiquei a gostar bastante do teu trabalho. Tenho uma admiração enorme pela malta que começa nessa rota das pequenas salas vazias e encontrando o seu caminho, que seja sempre a subir!",
+      "username": "samuel123"
+    },
+    {
+      "id": "e650",
+      "postId": "7e22",
+      "text": "A cobertura televisiva neste momento é só acerca dos jogadores que estão a chegar e se vem ou não o Ronaldo... Isto já nem é sobre o Jota.",
+      "username": "andre123"
+    },
+    {
+      "id": "464f",
+      "postId": "e2a5",
+      "text": "Já te sigo à algum tempo, gosto do teu humor e do teu material. Boa sorte!!",
+      "username": "andre123"
+    },
+    {
+      "id": "0467",
+      "postId": "7e22",
+      "text": "Concordo",
+      "username": "maria"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "João",
+      "password": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "maria",
+      "password": "abcd",
+      "role": "leitor"
+    },
+    {
+      "id": "a0e0",
+      "username": "samuel123",
+      "password": "12345",
+      "role": "leitor"
+    }
+  ],
+  "reports": [
+    {
+      "id": "cb46",
+      "postId": "29cb",
+      "reportedUser": "João",
+      "reportedBy": "andre123",
+      "reason": "Discurso violento"
+    },
+    {
+      "id": "16b4",
+      "postId": "e2a5",
+      "reportedUser": "maria",
+      "reportedBy": "andre123",
+      "reason": "Discurso de ódio"
+    },
+    {
+      "id": "40e8",
+      "postId": "29cb",
+      "reportedUser": "João",
+      "reportedBy": "samuel123",
+      "reason": "Spam"
+    }
+  ],
+  "likes": [
+    {
+      "id": "like1",
+      "postId": "81fc",
+      "username": "maria"
+    },
+    {
+      "id": "ba33",
+      "postId": "81fc",
+      "username": "João"
+    },
+    {
+      "id": "2e6e",
+      "postId": "29cb",
+      "username": "maria"
+    },
+    {
+      "id": "194e",
+      "postId": "e2a5",
+      "username": "maria"
+    },
+    {
+      "id": "0e05",
+      "postId": "e2a5",
+      "username": "samuel123"
+    },
+    {
+      "id": "7964",
+      "postId": "29cb",
+      "username": "samuel123"
+    },
+    {
+      "id": "cf26",
+      "postId": "7e22",
+      "username": "andre123"
+    },
+    {
+      "id": "8a66",
+      "postId": "29cb",
+      "username": "andre123"
+    },
+    {
+      "id": "4471",
+      "postId": "e2a5",
+      "username": "andre123"
+    },
+    {
+      "id": "b346",
+      "postId": "7e22",
+      "username": "João"
+    },
+    {
+      "id": "8077",
+      "postId": "e2a5",
+      "username": "João"
+    },
+    {
+      "id": "f0b3",
+      "postId": "29cb",
+      "username": "João"
+    },
+    {
+      "id": "44fb",
+      "postId": null,
+      "username": "maria"
+    }
+  ]
+}

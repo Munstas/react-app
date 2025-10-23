@@ -1,0 +1,112 @@
+/* Layout principal cobre o ecrã todo */
+.layout, .main, .feed {
+  min-height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+  background: #f5f7fa;
+}
+
+/* Feed centralizado e simétrico */
+.feed {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 32px 60px 32px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Comentários: fonte maior e caixa maior */
+.comment-section {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.comment-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px 0;
+}
+
+.comment-section li {
+  font-size: 1.35em;           /* 1.35em ≈ 22px se base for 16px */
+  line-height: 1.5;
+  margin-bottom: 12px;
+  background: #e3f2fd;
+  padding: 16px 20px;
+  border-radius: 8px;
+  color: #222;
+  word-break: break-word;
+}
+
+/* Caixa de comentários grande */
+.comment-section form input[type="text"],
+.comment-section form textarea {
+  width: 100%;
+  min-height: 60px;
+  font-size: 1.25em;           /* Fonte maior na caixa */
+  padding: 14px 18px;
+  border: 1.5px solid #1976d2;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: #f9f9f9;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.comment-section form button {
+  font-size: 1.1em;
+  padding: 12px 36px;
+  border-radius: 25px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.comment-section form button:hover {
+  background: #125ea2;
+}
+
+/* Responsividade para manter simetria */
+@media (max-width: 1200px) {
+  .feed {
+    max-width: 98vw;
+    padding: 24px 2vw 32px 2vw;
+  }
+}
+
+/* Título do post */
+.post-card h3,
+.post-title {
+  font-size: 2.1em;     /* Aproximadamente 34px se base for 16px */
+  font-weight: bold;
+  color: #1976d2;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+/* Conteúdo do post */
+.post-card p,
+.post-content {
+  font-size: 1.35em;    /* Aproximadamente 22px se base for 16px */
+  color: #222;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.comment-section li {
+  color: #000;         /* Torna o texto dos comentários preto */
+  font-size: 1.35em;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  background: #e3f2fd;
+  padding: 16px 20px;
+  border-radius: 8px;
+  word-break: break-word;
+}

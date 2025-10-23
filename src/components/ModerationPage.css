@@ -1,0 +1,107 @@
+.moderation-section {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #181A1B;
+  padding: 60px 0 48px 0;
+}
+
+.moderation-container {
+  background: #23272A;
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+  max-width: 900px;
+  min-width: 600px;
+  width: 100%;
+  padding: 40px 48px;
+  color: #EDEDED;
+}
+
+.moderation-title {
+  font-size: 2rem;
+  color: #d32f2f;
+  margin-bottom: 24px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.moderation-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #23272A;
+}
+
+.moderation-table th, .moderation-table td {
+  padding: 16px 12px;
+  border-bottom: 1.5px solid #444950;
+  text-align: center;
+}
+
+.moderation-table th {
+  color: #4F8EF7;
+  font-size: 1.1em;
+}
+
+.delete-btn {
+  background: #d32f2f;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 8px;
+  font-size: 1.05rem;
+  transition: background 0.2s;
+}
+.delete-btn:hover {
+  background: #b71c1c;
+}
+
+.ban-btn {
+  background: #23272A;
+  color: #d32f2f;
+  border: 1.5px solid #d32f2f;
+  border-radius: 20px;
+  padding: 10px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 8px;
+  font-size: 1.05rem;
+  transition: background 0.2s, color 0.2s;
+}
+.ban-btn:hover {
+  background: #d32f2f;
+  color: #fff;
+}
+
+.ignore-btn {
+  background: #23272A;
+  color: #4F8EF7;
+  border: 1.5px solid #4F8EF7;
+  border-radius: 20px;
+  padding: 10px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1.05rem;
+  transition: background 0.2s, color 0.2s;
+}
+.ignore-btn:hover {
+  background: #4F8EF7;
+  color: #fff;
+}
+
+.success-message {
+  color: #388e3c;
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 1.05rem;
+}
+.error-message {
+  color: #d32f2f;
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 1.05rem;
+}

@@ -1,0 +1,369 @@
+/* HOME PAGE – DARK MODE, HEADER FIXO E CAIXAS MAIORES */
+
+/* Secção principal da homepage */
+.homepage-section {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  background: #000000; /* Fundo escuro */
+  gap: 40px;
+  box-sizing: border-box;
+  padding: 60px 0 48px 0;
+}
+
+/* Container central maior */
+.homepage-container {
+  background: #000000;
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+  max-width: 900px;
+  min-width: 600px;
+  width: 100%;
+  padding: 40px 48px 40px 48px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  color: #EDEDED;
+  margin-left: 70px;
+}
+
+/* Logo */
+.logo {
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #4F8EF7;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* Toolbar de pesquisa e novo post */
+.homepage-toolbar {
+  width: 100%;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  align-items: center;
+}
+.homepage-search {
+  flex: 1;
+  color: #EDEDED;
+  background: #23272A;
+  padding: 16px 28px;
+  border-radius: 25px;
+  border: 1.5px solid #444950;
+  font-size: 1.18rem;
+  margin-left: 20px;
+}
+/* Botão novo post */
+.novo-post-btn {
+  background: #4F8EF7;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 16px 44px;
+  font-size: 1.22em;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(79, 142, 247, 0.08);
+  transition: background 0.2s;
+  margin-left: 50px;
+}
+.novo-post-btn:hover {
+  background: #2563eb;
+}
+
+/* Área dos posts – caixas maiores */
+.posts-area {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Cartão do post */
+.post-card {
+  background: #2C2F34;
+  border-radius: 14px;
+  padding: 36px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.17);
+  word-wrap: break-word;
+  max-width: 100%;
+  min-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: #EDEDED;
+}
+
+/* User do post */
+.post-user {
+  width: 100%;
+  margin-bottom: 4px;
+}
+.post-username {
+  color: #4F8EF7;
+  font-weight: 700;
+  font-size: 1.18em;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Título e conteúdo do post */
+.post-title {
+  font-size: 2.4em;
+  font-weight: bold;
+  color: #4F8EF7;
+  margin-bottom: 16px;
+  line-height: 1.18;
+}
+.post-content {
+  font-size: 1.5em;
+  color: #e6e5e5 !important;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Ações do post: Flexbox com grupos esquerda/direita */
+.post-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between; /* separa esquerda/direita */
+  width: 100%;
+  margin: 16px 0 0 0;
+}
+.post-actions-left {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+  align-items: center;
+}
+.post-actions-right {
+  display: flex;
+  align-items: center;
+}
+
+/* Botão editar */
+.edit-btn {
+  background: #23272A;
+  color: #4F8EF7;
+  border: 1.5px solid #4F8EF7;
+  border-radius: 20px;
+  padding: 10px 28px;
+  font-size: 1.08rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.edit-btn:hover {
+  background: #4F8EF7;
+  color: #fff;
+}
+
+/* Botão denunciar */
+.report-btn {
+  background: #d32f2f;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1.05rem;
+  margin-left: 8px;
+}
+.report-btn:hover {
+  background: #b71c1c;
+}
+.report-menu {
+  position: absolute;
+  background: #23272A;
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  padding: 8px 0;
+  margin-top: 4px;
+  z-index: 10;
+  list-style: none;
+}
+.report-menu li button {
+  background: none;
+  border: none;
+  color: #fff;
+  padding: 10px 26px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  font-size: 1.02em;
+}
+.report-menu li button:hover {
+  background: #d32f2f;
+}
+
+/* Botão comentar (maior na horizontal) */
+.comment-toggle-btn {
+  background: #23272A;
+  color: #4F8EF7;
+  border: 1.5px solid #4F8EF7;
+  border-radius: 20px;
+  padding: 10px 40px; /* Aumentado para mais largura */
+  min-width: 140px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 0; /* Remove margem extra vertical */
+  transition: background 0.2s, color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.comment-toggle-btn:hover {
+  background: #4F8EF7;
+  color: #fff;
+}
+
+/* Like button */
+.like-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.35rem;
+  margin-right: 8px;
+  transition: transform 0.1s;
+  vertical-align: middle;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 18px;
+}
+.like-button.liked span[aria-hidden="true"] {
+  color: #e53935;
+  transform: scale(1.2);
+}
+.like-count {
+  font-size: 1.08rem;
+  margin-left: 6px;
+  color: #4F8EF7;
+}
+
+/* Mensagens de sucesso e erro */
+.success-message {
+  color: #388e3c;
+  margin-top: 12px;
+  text-align: center;
+  font-size: 1.08rem;
+}
+.error-message {
+  color: #d32f2f;
+  margin-top: 12px;
+  text-align: center;
+  font-size: 1.08rem;
+}
+
+/* Trends lateral maior e escura */
+.homepage-trends {
+  position: fixed;
+  top: 0px;
+  right: 0;
+  width: 150px;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+  background: #23272A;
+  border-radius: 16px;
+  padding: 40px 28px;
+  color: #EDEDED;
+  z-index: 100;
+}
+
+.homepage-trends h3 {
+  color: #4F8EF7;
+  font-size: 1.3rem;
+  margin-bottom: 22px;
+  text-align: left;
+}
+.homepage-trends ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.homepage-trends li {
+  color: #EDEDED;
+  font-size: 1.16rem;
+  margin-bottom: 12px;
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+  .homepage-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    padding-top: 60px;
+    padding-bottom: 24px;
+  }
+
+  .homepage-trends {
+    margin-top: 0;
+    max-width: 98vw;
+    min-width: 0;
+    width: 100%;
+    padding: 28px 4vw;
+    position: static;   /* <-- ESSENCIAL */
+    top: unset;
+    right: unset;
+    height: auto;
+    border-radius: 16px;
+    z-index: auto;
+  }
+  .homepage-container {
+    min-width: 0;
+    max-width: 98vw;
+    padding: 32px 4vw 24px 4vw;
+    margin-left: 0;
+  }
+  .post-card {
+    min-width: 0;
+    max-width: 98vw;
+    padding: 24px 2vw 18px 2vw;
+  }
+  .logo {
+    font-size: 1.5rem;
+  }
+}
+
+/* Ajuste para comentários */
+.comment-section li {
+  color: #e2e1e1 !important;
+  background: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  font-size: 1.15em;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  word-break: break-word;
+}
+.comment-username {
+  font-weight: bold;
+  color: #1976d2 !important;
+  margin-right: 6px;
+}
+.comment-section form textarea {
+  background: none !important;
+  border: 1.5px solid #1976d2;
+  color: #cfcfcf;
+}
+.comment-section form button {
+  color: #1976d2;
+  border: 1.5px solid #1976d2;
+}
+.comment-section form button:hover {
+  background: #1976d2;
+  color: #fff;
+}

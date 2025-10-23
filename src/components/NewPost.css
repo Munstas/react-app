@@ -1,0 +1,143 @@
+.newpost-section {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #181A1B;
+  gap: 40px;
+  box-sizing: border-box;
+  padding: 60px 0 48px 0; 
+}
+
+.newpost-container {
+  background: #23272A;
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+  max-width: 900px;
+  min-width: 600px;
+  width: 100%;
+  padding: 40px 48px 40px 48px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  color: #EDEDED;
+}
+
+.logo {
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #4F8EF7;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.newpost-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.newpost-title {
+  font-size: 2rem;
+  color: #4F8EF7;
+  margin-bottom: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.newpost-input {
+  font-size: 1.2em;
+  color: #EDEDED;
+  padding: 14px 18px;
+  border: 1.5px solid #4F8EF7;
+  border-radius: 8px;
+  background: #181A1B;
+  margin-bottom: 10px;
+}
+
+.newpost-textarea {
+  font-size: 1.18em;
+  color: #EDEDED;
+  min-height: 120px;
+  padding: 14px 18px;
+  border: 1.5px solid #4F8EF7;
+  border-radius: 8px;
+  background: #181A1B;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+
+.newpost-btn {
+  background: #4F8EF7;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 14px 0;
+  font-size: 1.18em;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(79, 142, 247, 0.08);
+  transition: background 0.2s;
+}
+.newpost-btn:hover {
+  background: #2563eb;
+}
+
+.success-message {
+  color: #388e3c;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 1.05rem;
+}
+.error-message {
+  color: #d32f2f;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+
+.newpost-trends h3 {
+  color: #4F8EF7;
+  font-size: 1.3rem;
+  margin-bottom: 22px;
+  text-align: left;
+}
+.newpost-trends ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.newpost-trends li {
+  color: #EDEDED;
+  font-size: 1.16rem;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 1200px) {
+  .newpost-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    padding-top: 60px;
+    padding-bottom: 24px;
+  }
+  .newpost-trends {
+    margin-top: 0;
+    max-width: 98vw;
+    min-width: 0;
+    width: 100%;
+    padding: 28px 4vw;
+  }
+  .newpost-container {
+    min-width: 0;
+    max-width: 98vw;
+    padding: 32px 4vw 24px 4vw;
+  }
+}
